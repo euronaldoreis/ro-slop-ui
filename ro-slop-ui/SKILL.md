@@ -1,9 +1,9 @@
 ---
-name: "de-slop-ui"
+name: "ro-slop-ui"
 description: "Use ao criar ou revisar UI (telas, componentes, apps mobile) para remover o visual genérico de IA: sem bordas pesadas, emojis, badges berrantes, fillers; com ritmo, hierarquia e acabamento."
 ---
 
-# de-slop UI
+# ro-slop UI
 
 Guia para transformar uma UI "gerada por IA" (genérica, cheia de bordas, badges e enfeites) em uma interface limpa e com acabamento. Baseado na evolução de uma tela de Messages (iOS) em que cada passo removeu ruído e refinou um token por vez.
 
