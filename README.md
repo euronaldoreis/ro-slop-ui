@@ -24,9 +24,9 @@ Tela de mensagens de exemplo: à esquerda o visual genérico de IA (divisórias,
 **Claude Code** (todas as sessões):
 
 ```bash
-git clone https://github.com/euronaldoreis/de-slop-ui.git
+git clone https://github.com/euronaldoreis/ro-slop-ui.git
 mkdir -p ~/.claude/skills
-cp -r de-slop-ui/ro-slop-ui ~/.claude/skills/
+cp -r ro-slop-ui/ro-slop-ui ~/.claude/skills/
 ```
 
 **Só em um projeto:** copie a pasta `ro-slop-ui/` para `.claude/skills/` dentro do repositório.
